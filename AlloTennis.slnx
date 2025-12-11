@@ -1,0 +1,9 @@
+<Solution>
+  <Project Path="AlloTennis.ApiService/AlloTennis.ApiService.csproj" />
+  <Project Path="AlloTennis.AppHost/AlloTennis.AppHost.csproj" />
+  <Project Path="AlloTennis.Application/AlloTennis.Application.csproj" />
+  <Project Path="AlloTennis.Infrastructure/AlloTennis.Infrastructure.csproj" />
+  <Project Path="AlloTennis.Tests/AlloTennis.Tests.csproj" />
+  <Project Path="AlloTennis.Web/AlloTennis.Web.csproj" />
+  <Project Path="Domain/AlloTennis.Domain.csproj" />
+</Solution>
